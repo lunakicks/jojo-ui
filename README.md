@@ -7,6 +7,9 @@ Personal [shadcn/ui](https://ui.shadcn.com) registry — reusable components you
 | Item | Install |
 | --- | --- |
 | Navigation Drawer | `npx shadcn@latest add lunakicks/jojo-ui/navigation-drawer` |
+| Date Picker | `npx shadcn@latest add lunakicks/jojo-ui/date-picker` |
+| Calendar | `npx shadcn@latest add lunakicks/jojo-ui/calendar` |
+| Popover | `npx shadcn@latest add lunakicks/jojo-ui/popover` |
 | Sheet | `npx shadcn@latest add lunakicks/jojo-ui/sheet` |
 | Button | `npx shadcn@latest add lunakicks/jojo-ui/button` |
 | `cn` utils | `npx shadcn@latest add lunakicks/jojo-ui/utils` |

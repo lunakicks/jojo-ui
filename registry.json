@@ -68,6 +68,59 @@
           "target": "components/ui/navigation-drawer.tsx"
         }
       ]
+    },
+    {
+      "name": "popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "Floating panel built on Base UI Popover (base-nova).",
+      "dependencies": ["@base-ui/react"],
+      "registryDependencies": ["lunakicks/jojo-ui/utils"],
+      "files": [
+        {
+          "path": "components/ui/popover.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/popover.tsx"
+        }
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:ui",
+      "title": "Calendar",
+      "description": "Month calendar built on react-day-picker with shadcn styling.",
+      "dependencies": ["react-day-picker", "lucide-react"],
+      "registryDependencies": [
+        "lunakicks/jojo-ui/button",
+        "lunakicks/jojo-ui/utils"
+      ],
+      "files": [
+        {
+          "path": "components/ui/calendar.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/calendar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "date-picker",
+      "type": "registry:ui",
+      "title": "Date Picker",
+      "description": "Popover + Calendar date picker that stores a local YYYY-MM-DD value.",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": [
+        "lunakicks/jojo-ui/calendar",
+        "lunakicks/jojo-ui/popover",
+        "lunakicks/jojo-ui/button",
+        "lunakicks/jojo-ui/utils"
+      ],
+      "files": [
+        {
+          "path": "components/ui/date-picker.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/date-picker.tsx"
+        }
+      ]
     }
   ]
 }
