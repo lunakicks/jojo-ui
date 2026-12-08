@@ -1,0 +1,73 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "jojo-ui",
+  "homepage": "https://github.com/lunakicks/jojo-ui",
+  "items": [
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "title": "cn utils",
+      "description": "clsx + tailwind-merge helper used by jojo-ui components.",
+      "dependencies": ["clsx", "tailwind-merge"],
+      "files": [
+        {
+          "path": "lib/utils.ts",
+          "type": "registry:lib",
+          "target": "lib/utils.ts"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Base UI button with shadcn base-nova variants.",
+      "dependencies": ["@base-ui/react", "class-variance-authority"],
+      "registryDependencies": ["lunakicks/jojo-ui/utils"],
+      "files": [
+        {
+          "path": "components/ui/button.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "title": "Sheet",
+      "description": "Side panel built on Base UI Dialog (base-nova).",
+      "dependencies": ["@base-ui/react", "lucide-react"],
+      "registryDependencies": [
+        "lunakicks/jojo-ui/button",
+        "lunakicks/jojo-ui/utils"
+      ],
+      "files": [
+        {
+          "path": "components/ui/sheet.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/sheet.tsx"
+        }
+      ]
+    },
+    {
+      "name": "navigation-drawer",
+      "type": "registry:ui",
+      "title": "Navigation Drawer",
+      "description": "Mobile navigation drawer with header, scrollable body, and sticky footer. Keeps open across in-drawer context switches; close section links with useNavigationDrawer().close().",
+      "dependencies": ["@base-ui/react"],
+      "registryDependencies": [
+        "lunakicks/jojo-ui/sheet",
+        "lunakicks/jojo-ui/button",
+        "lunakicks/jojo-ui/utils"
+      ],
+      "files": [
+        {
+          "path": "components/ui/navigation-drawer.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/navigation-drawer.tsx"
+        }
+      ]
+    }
+  ]
+}
